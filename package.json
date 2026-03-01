@@ -1,0 +1,28 @@
+{
+  "name": "indojs",
+  "version": "1.0.0",
+  "description": "Bahasa Pemrograman JavaScript Berbasis Bahasa Indonesia",
+  "main": "indojs.js",
+  "bin": {
+    "indojs": "./indojs.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mraqrev/indojs.git"
+  },
+  "keywords": [
+    "indojs",
+    "indonesia",
+    "javascript",
+    "transpiler",
+    "cli"
+  ],
+  "author": "mraqrev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
